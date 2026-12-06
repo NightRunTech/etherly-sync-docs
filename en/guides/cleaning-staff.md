@@ -1,6 +1,6 @@
 ---
 title: 'Cleaning Staff'
-description: "Adding a cleaner under Cleaning Team Management, assigning properties, sending the link by SMS and its delivery status, logging in with a one-time code, installing on the home screen, what they see and the 'Ready' mark, the “Clean & Ready” marking and “Guest name on tasks” settings, notifications for same-day changes, manual tasks, revoking access."
+description: "Adding a cleaner under Cleaning Team Management, assigning properties, sending the link by SMS and its delivery status, logging in with a one-time code, installing on the home screen, what they see and the 'Ready' mark, the “Clean & Ready” marking and “Guest name on tasks” settings, the note for preparing the arrival with `##` in the booking's note, notifications for same-day changes, manual tasks, revoking access."
 ---
 
 ## What it is
@@ -91,6 +91,12 @@ The "Ready" mark applies to each task's specific day — every day is marked ind
 <Warning>
 Cleaning staff **never see** a guest's phone, email or ID number. They see the guest's name (first name and last-name initial) only if you turn on **Guest name on tasks**.
 </Warning>
+
+---
+
+## Note for preparing the arrival
+
+In the booking's note, write what needs to be prepared between `##`: `##Add a baby cot##`. The text appears on the cleaning task that prepares the arrival and on the Check-ins page, next to the booking. The cleaning staff see only what is inside the `##`, not the rest of the note. For several instructions, put each one in its own `##`. A change shows after the next booking sync. It applies to the connections that bring the booking's note: Hosthub, Lodgify, Smoobu.
 
 ---
 

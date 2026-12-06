@@ -1,6 +1,6 @@
 ---
 title: 'Online Check-In'
-description: "Enabling it under Integrations, the check-in link per booking or per channel with a ready-made message and how long it is valid, per-property settings and requests, form languages and steps, the Online Check-Ins screen with filters, search and cleaning status, email notifications, and what goes to AADE without a check-in."
+description: "Enabling it under Integrations, the check-in link per booking or per channel with a ready-made message and how long it is valid, per-property settings and requests, form languages and steps, the Online Check-Ins screen with filters, search, cleaning status and booking note, email notifications, and what goes to AADE without a check-in."
 ---
 
 ## What is Online Check-In
@@ -187,6 +187,8 @@ Each booking row shows a ✨ indicator with a timestamp if the property has alre
 ### Booking detail
 
 Click **View** to see the full submission: phone, country, identification type and number (decrypted), arrival time, additional guests, requests, notes, and cleaning status.
+
+If the booking's note has text between `##`, you see it here as **Booking note**, and the booking row shows the note icon. See [Note for preparing the arrival](/en/guides/cleaning-staff).
 
 ### Sidebar badge
 
