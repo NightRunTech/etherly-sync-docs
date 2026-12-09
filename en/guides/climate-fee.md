@@ -1,6 +1,6 @@
 ---
 title: "Climate Resilience Fee"
-description: "How the fee follows from Regime, Dwelling type, floor area and season, property setup and the organisation's Climate-fee tax under Tax details, the monthly AADE form on the Climate Resilience Fee page (CSV export, Per booking view, pending receipts), the View climate fee document button and zero-amount bookings."
+description: "How the fee follows from Regime, Dwelling type, floor area and season, property setup and the organisation's Climate-fee tax under Tax details, the monthly AADE form on the Climate Resilience Fee page (CSV export, Per booking view, pending receipts), the View climate fee document button, the Open in KissBill and View in myDATA buttons and zero-amount bookings."
 ---
 
 # Climate Resilience Fee
@@ -121,6 +121,8 @@ In the expanded row of an invoiced booking, next to the **View document** button
 The button appears once the invoicing provider returns the document link, shortly after the myDATA transmission completes. If you have just sent the booking, refresh the page in a moment.
 
 When a stay spans both seasonal periods, two climate fee documents are issued. The button then opens a list with one link per period — summer and winter — so you can view both.
+
+On a booking invoiced with KissBill, the buttons sit in the **Open in KissBill:** row. **Document**, **Payment receipt** and **Climate fee** each open that document's page in KissBill, in a new tab. **Document** also appears for a draft. All the myDATA links are under the **View in myDATA** button at the end of the row. If you are not signed in to KissBill, sign in first and press the button again.
 
 ## Zero-amount bookings
 
