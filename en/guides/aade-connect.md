@@ -1,6 +1,6 @@
 ---
 title: "AADE Connect Settings"
-description: "How you create the AADE Connect connection under Integrations (and a second one for another account), how you map each property to its AADE property (AMA), how you set the rental payment method per channel under Channels (bank, cash, other) and which value takes precedence in the declaration."
+description: "How you create the AADE Connect connection under Integrations (and a second one for another account), how you change the connection's TAXISnet password, how you map each property to its AADE property (AMA), how you set the rental payment method per channel under Channels (bank, cash, other) and which value takes precedence in the declaration."
 ---
 
 # AADE Connect Settings
@@ -19,6 +19,12 @@ Once the connection exists, continue with two settings:
 
 1. **Property mapping**, under **Settings → AADE Connect**: link each of your properties to the corresponding AADE property. This page lists properties only once a connection exists.
 2. **Rental payment method**, under **Settings → Channels**: set a default payment method for each booking channel.
+
+## Changing your TAXISnet password
+
+If you change your password in TAXISnet, change it in DeskBoy too, so that declarations keep being submitted. Open **Settings → Integrations**, find the connection on the **AADE Connect** card, enter the new **Password** and press **Save**. On save, DeskBoy verifies the new credentials with AADE; if they are not accepted, you see the error in the same window. To change the **AADE Username**, enter the password along with it.
+
+If AADE no longer accepts the password, DeskBoy stops the declarations of this connection and notifies you in the app and by email until you enter the new one.
 
 ---
 
