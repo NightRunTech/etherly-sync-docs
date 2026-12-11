@@ -1,6 +1,6 @@
 ---
 title: "Account activation"
-description: "The activation steps in order: email verification, phone verification with an SMS code and its messages, choosing your capacity (private individual or business) with tax ID lookup, connecting your channel manager (Hosthub, Airbnb, Hospitable, Smoobu, Lodgify, Hostaway or Hostfully), the Free plan at the start, when you connect your invoicing provider under Integrations, and how to change your number and name later from your Profile."
+description: "The activation steps in order: email verification, phone verification with an SMS code and its messages, choosing your capacity (private individual or business) with tax ID lookup, connecting your channel manager (Hosthub, Airbnb, Hospitable, Smoobu, Lodgify, Hostaway or Hostfully), the Free plan at the start, when you connect your invoicing provider under Integrations, and how to change your number, name and sign-in email later from your Profile."
 ---
 
 # Account activation
@@ -12,6 +12,8 @@ To get started with DeskBoy, you complete a few quick activation steps. You don'
 <Steps>
   <Step title="Verify email">
     After signing up you receive a confirmation email. Click the link to verify your email. (You can request a resend if it doesn't arrive.)
+
+    You can change your sign-in email later from your **Profile**, with **Change email**: the change is confirmed with a code sent to the new email (see [Signing in & security](/en/guides/sign-in)).
   </Step>
   <Step title="Verify phone">
     Enter your phone number in international format (e.g. `+306900000000`), receive a code by SMS, and enter it to verify.

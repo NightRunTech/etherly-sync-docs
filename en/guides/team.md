@@ -1,6 +1,6 @@
 ---
 title: "User Management"
-description: "The Owner, Admin, User and Accountant roles and what each can do, how you invite a new user from “Users” and who assigns which role, what to do with an expired invitation, how you remove a user, what the activity history records, and who can export all account data or connect AI tools through DeskBoy MCP."
+description: "The Owner, Admin, User and Accountant roles and what each can do, how you invite a new user from “Users” and who assigns which role, what to do with an expired invitation, how you remove a user, how you change a user's sign-in email with “Change email” in the ⋯ menu of their row, what “Email change pending” shows, when to use “Resend confirmation” or “Cancel email change”, what the activity history records, and who can export all account data or connect AI tools through DeskBoy MCP."
 ---
 
 # User Management
@@ -82,6 +82,33 @@ Access is removed **immediately**.
 The Owner can remove any user; an Admin can remove Users and Accountants. The Owner cannot be removed.
 </Warning>
 
+## Changing a user's email
+
+When a user's email address changes, you change their sign-in email without having to remove them: they keep their name, phone number and their conversations with Nio.
+
+<Steps>
+  <Step title="Open the change">
+    Click the user icon at the top right → **"Users"** → the **⋯** menu on the user's row → **"Change email"**.
+  </Step>
+  <Step title="Send the confirmation">
+    Enter the **New sign-in email** and click **"Send confirmation"**. A confirmation message arrives at the new email.
+  </Step>
+  <Step title="The user confirms">
+    The user clicks **"Confirm new email"** in the message, and again on the page that opens. From that moment they sign in with the new email; all their devices are signed out. The old email gets a notice with an undo that is open for 7 days (see [Signing in & security](/en/guides/sign-in)).
+  </Step>
+</Steps>
+
+The confirmation link is valid for 7 days. Until then, the user signs in with their current email.
+
+While the change awaits confirmation, **"Email change pending"** shows under the user's name, with the new email and until when the link is valid. In the **⋯** menu of their row:
+
+- **"Resend confirmation"**: sends the message to the new email again, when the first one was lost. The deadline stays the same.
+- **"Cancel email change"**: stops the change, for example when the new email was mistyped. The link that was sent no longer works.
+
+<Note>
+The Owner can change any user's email; an Admin can change the email of Users and Accountants. You change your own email from your **Profile** (see [Signing in & security](/en/guides/sign-in)).
+</Note>
+
 ## Activity history
 
-Every action on bookings and documents, every change to properties, settings and connections, and every user invitation or removal is recorded with the user who performed it, so you always know who did what and when.
+Every action on bookings and documents, every change to properties, settings and connections, every user invitation or removal and every sign-in email change is recorded with the user who performed it, so you always know who did what and when. An email change shows the old and the new email, and when it was undone, if it was.
