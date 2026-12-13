@@ -1,6 +1,6 @@
 ---
 title: "Short-Term Rental Declarations (AADE)"
-description: "Stay declarations to AADE via AADE Connect, the difference from myDATA, the To Declare and History tabs, the Historical label on a booking, manual and automatic submission, cancelled bookings and Skip, an existing declaration for the same dates, undeclared bookings, guest identification, platform mapping, payment method."
+description: "Stay declarations to AADE via AADE Connect, the difference from myDATA, the To Declare and History tabs, the Historical label on a booking, manual and automatic submission, cancelled bookings and Skip, an existing declaration for the same dates and the “I declared it at AADE myself” button, undeclared bookings, guest identification, platform mapping, payment method."
 ---
 
 # Short-Term Rental Declarations
@@ -35,9 +35,10 @@ Declarations are found under **Declarations** in the sidebar — bookings ready 
 | Processing | The submission is being processed by AADE — this can take up to an hour; no action needed |
 | Draft | The declaration has been prepared but not yet sent to AADE |
 | Waiting | The channel did not answer when we checked the booking before declaring. We retry automatically every day, for up to 3 days — no action needed |
-| Needs action | Automatic submission has stopped. If the channel connection credentials are no longer valid, update them in Connections and the declaration will be sent automatically once the connection is confirmed. If we tried for 3 days without an answer, or the declaration deadline is close, submit the declaration manually |
+| Needs action | Automatic submission has stopped. If the channel connection credentials are no longer valid, update them in Connections and the declaration will be sent automatically once the connection is confirmed. If we tried for 3 days without an answer, or the declaration deadline is close, submit the declaration manually. The same status appears when AADE already holds a declaration for the same property with different dates — see “A declaration already exists for those dates” |
 | Draft at AADE | A Draft declaration exists at AADE awaiting finalization |
 | Submitted | Final submission — no action required |
+| Declared outside the app | You confirmed that you declared the stay yourself directly on AADE — no action required |
 | Failed | Submission failed — the message explains whether it was a temporary AADE issue (worth retrying) or needs your action, e.g. checking your TAXISnet credentials |
 | Cancellation failed | AADE still holds the draft declaration. Click "Cancel Draft" to try again |
 | Skipped | Manually excluded from declaration |
@@ -110,6 +111,10 @@ To declare the booking, first cancel the existing declaration on the AADE platfo
 
 <Note>
 If the existing declaration was filed directly on AADE rather than through the app, only its declaration number (Α/Α) is shown — the rest of its details live on the AADE platform.
+</Note>
+
+<Note>
+If the existing declaration was filed directly on AADE with different dates and covers nights of the booking, the booking stays under To Declare and shows as **“Needs action”**, and its note gives that declaration's number (Α/Α) and period. If it is the declaration for this stay, click **“I declared it at AADE myself”** and confirm: the booking is marked **“Declared outside the app”** and no other declaration is sent for it.
 </Note>
 
 ### Overlapping bookings
