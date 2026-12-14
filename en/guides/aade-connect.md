@@ -11,7 +11,7 @@ Setup happens on three pages, in this order: first you create the connection und
 
 ## Connecting to AADE
 
-Before anything else, create the connection. Open **Settings → Integrations**, find the **AADE Connect** card and press **Connect**. Fill in the title you want the connection to have, your **AADE Username** and **Password**. Press **Test connection** and, once it succeeds, press **Save** — until the test succeeds, Save stays disabled.
+Before anything else, create the connection. Open **Settings → Integrations**, find the **AADE Connect** card and press **Connect**. Fill in the title you want the connection to have, your **AADE Username** and **Password**. Press **Test connection** and, once it succeeds, press **Save** — for a new connection, until the test succeeds, Save stays disabled.
 
 For properties registered under another account in AADE's Short-Term Stay Registry, add another connection with **New Connection** on the same card.
 
@@ -22,7 +22,7 @@ Once the connection exists, continue with two settings:
 
 ## Changing your TAXISnet password
 
-If you change your password in TAXISnet, change it in DeskBoy too, so that declarations keep being submitted. Open **Settings → Integrations**, find the connection on the **AADE Connect** card, enter the new **Password** and press **Save**. On save, DeskBoy verifies the new credentials with AADE; if they are not accepted, you see the error in the same window. To change the **AADE Username**, enter the password along with it.
+If you change your password in TAXISnet, change it in DeskBoy too, so that declarations keep being submitted. Open **Settings → Integrations**, find the connection on the **AADE Connect** card and press **Configure**. Enter the new **Password** and press **Save**: no Test connection is needed here, because saving itself verifies the new credentials with AADE. If they are not accepted, you see the error in the same window. To change the **AADE Username**, enter the password along with it.
 
 If AADE no longer accepts the password, DeskBoy stops the declarations of this connection and notifies you in the app and by email until you enter the new one.
 
