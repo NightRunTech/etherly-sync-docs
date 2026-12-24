@@ -120,6 +120,8 @@ Then, in **Settings → Advanced**, section **AADE - VAT Number Lookup**, enter 
 
 The switch **Automatic split at period changes**. Bookings that run into a new year or another climate fee season are split into two documents on 31/12, 31/3 and 31/10. Those departing on 1/1, 1/4 or 1/11 are issued whole the day before.
 
+With automatic invoicing, on 31/12 these documents are issued at 18:00, so that any cancellations made that day can come through first. If the Execution time is between 19:00 and 23:00, they are issued at that time.
+
 Without automatic invoicing, you send the document yourself that day from today's bookings.
 
 We suggest keeping it on, so that each document is issued within the period it covers. Ask your accountant what applies to your business.
