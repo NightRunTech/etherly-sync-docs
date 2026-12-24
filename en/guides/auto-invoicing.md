@@ -1,6 +1,6 @@
 ---
 title: "Auto-Invoicing"
-description: "Enabling it and the Execution time from Checkouts, which bookings are auto-invoiced, the cancellation check before issuing, the daily report, the standalone climate fee at the rate change, per-channel and per-property settings under Channels, tax ID lookup and year-end booking split under Advanced."
+description: "Enabling it and the Execution time from Checkouts, which bookings are auto-invoiced, the cancellation check before issuing, the daily report, the standalone climate fee at the rate change, per-channel and per-property settings under Channels, tax ID lookup and the booking split at period changes under Advanced."
 ---
 
 # Auto-Invoicing
@@ -116,9 +116,13 @@ It needs an **Access Code** and a **User Password**: special codes you create on
 
 Then, in **Settings → Advanced**, section **AADE - VAT Number Lookup**, enter them and press **Test Connection and Save**.
 
-### Year-End — Booking Split
+### Period change — Booking split
 
-Toggle for automatic cross-year booking splits. Only active when auto-invoicing is enabled. It is enabled by default.
+The switch **Automatic split at period changes**. Bookings that run into a new year or another climate fee season are split into two documents on 31/12, 31/3 and 31/10. Those departing on 1/1, 1/4 or 1/11 are issued whole the day before.
+
+Without automatic invoicing, you send the document yourself that day from today's bookings.
+
+We suggest keeping it on, so that each document is issued within the period it covers. Ask your accountant what applies to your business.
 
 ## Changing the execution time
 
