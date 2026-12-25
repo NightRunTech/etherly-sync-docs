@@ -20,7 +20,7 @@ The **Climate Resilience Fee** page gives you the figures in the order the AADE 
 - **Export form (CSV)** downloads the same layout for your accountant.
 - The **Per booking** view shows which stays the totals come from.
 
-The payment declaration is submitted on myAADE by the end of the following month — the page reminds you of the date.
+The payment declaration is submitted on myAADE by the end of the following month — the page reminds you of the date. At the top of the page you will find the link to the declaration on myAADE and the steps.
 
 <Note>
 The fee is declared **per tax ID**. If you have more than one fiscal entity (for example a private individual and a company), the page shows a **separate form for each**, with its own figures. The "number of businesses" fills itself in: **0** for a private individual with no business registration, **1** for a business.
